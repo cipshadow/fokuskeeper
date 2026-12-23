@@ -1,2 +1,2 @@
 # Dependencies required only to build a distributable macOS app.
-pyinstaller==6.19.0
+pyinstaller==6.22.3
